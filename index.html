@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+     <title>JS-2</title>
+     <style type="text/tailwindcss">
+       @import "tailwindcss"; 
+     </style>
+</head>
+<body class="conteiner mx-auto w-4/5">
+
+    <div class="w-4/6 mt-4">
+        <h1 class="text-green-500 text-xl font-bold">TEST DIVERTIDO</h1>
+        <p id="uno" class="mt-4">1. Ordena estos animales en orden de preferencia:</p>  
+            <blockquote>
+                <p class="flex items-center my-2.5 ml-12 gap-4">
+                    <label  for="vaca" class="w-1/2">Vaca:</label>
+                    <input id="vaca" class=" border border-gray-600 rounded-sm text-green-500 pl-4" type="number">
+                </p>
+                
+                <p class="flex items-center my-2.5 ml-12 gap-4">
+                    <label  for="tigre" class="w-1/2">Tigre:</label>
+                    <input id="tigre" class=" border border-gray-600 rounded-sm text-green-500 pl-4" type="number">
+                </p>
+                <p class="flex items-center my-2.5 ml-12 gap-4">
+                    <label  for="obeja" class="w-1/2">Oveja:</label>
+                    <input id="obeja" class=" border border-gray-600 rounded-sm text-green-500 pl-4" type="number">
+                </p>
+                <p class="flex items-centre my-2.5 ml-12 gap-4">
+                    <label  for="caballo" class="w-1/2">Caballo:</label>
+                    <input id="caballo" class=" border border-gray-600 rounded-sm text-green-500 pl-4" type="number">
+                </p>
+                <p class="flex items-center my-2.5 ml-12 gap-4">
+                    <label  for="mono" class="w-1/2">Mono: </label>
+                    <input id="mono" class=" border border-gray-600 rounded-sm text-green-500 pl-4" type="number">
+                </p>
+            </blockquote>
+            
+            <p id="dos">2. Escribe una palabra que describa lo siguiente:</p>
+            <blockquote>
+                <p class="flex items-center my-2.5 ml-12 gap-4">
+                    <label  for="perro" class="w-1/2">Perro:</label>
+                    <input id="perro" class=" border border-gray-600 rounded-sm text-green-500 pl-4" type="text">
+                </p>
+            
+                <p class="flex items-center my-2.5 ml-12 gap-4">
+                    <label  for="gato" class="w-1/2">Gato:</label>
+                    <input id="gato" class="border border-gray-600 rounded-sm text-green-500 pl-4" type="text"><img class="w-24" src="img.jpg" alt="img">
+                </p>
+                <p class="flex items-center my-2.5 ml-12 gap-4">
+                    <label  for="rata" class="w-1/2">Rata:</label>
+                    <input id="rata" class=" border border-gray-600 rounded-sm text-green-500 pl-4" type="text">
+                </p>
+                <p class="flex items-center my-2.5 ml-12 gap-4">
+                    <label  for="cafe" class="w-1/2">Cafe:</label>
+                    <input id="cafe" class=" border border-gray-600 rounded-sm text-green-500 pl-4" type="text">
+                </p>
+                <p class="flex items-center my-2.5 ml-12 gap-4">
+                    <label  for="mar" class="w-1/2">Mar: </label>
+                    <input id="mar" class=" border border-gray-600 rounded-sm text-green-500 pl-4" type="text">
+                </p>
+            </blockquote>
+            
+            <p id="tres">3. Indica alguien importante para ti, que tu sugiera este color:</p>
+            <blockquote>
+                <p class="flex items-center my-2.5 ml-12 gap-4">
+                    <label  for="amarillo" class="w-1/2">Amarillo:</label>
+                    <input id="amarillo" class=" border border-gray-600 rounded-sm text-green-500 pl-4" type="text">
+                </p>
+                <p class="flex items-center my-2.5 ml-12 gap-4">
+                    <label  for="naranja-value" class="w-1/2">Naranja:</label>
+                    <input id="naranja" class="border border-gray-600 rounded-sm text-green-500 pl-4" type="text">
+                </p>
+                <p class="flex items-center my-2.5 ml-12 gap-4">
+                    <label  for="blanco" class="w-1/2">Blanco:</label>
+                    <input id="blanco" class=" border border-gray-600 rounded-sm text-green-500 pl-4" type="text">
+                </p>
+                <p class="flex items-center my-2.5 ml-12 gap-4">
+                    <label for="rojo" class="w-1/2">Rojo:</label>
+                    <input id="rojo" class=" border border-gray-600 rounded-sm text-green-500 pl-4" type="text">
+                </p>
+                <p class="flex items-center my-2.5 ml-12 gap-4">
+                    <label  for="verde" class="w-1/2">Verde: </label>
+                    <input id="verde" class=" border border-gray-600 rounded-sm text-green-500 pl-4" type="text">
+                </p>
+            </blockquote>
+            <p>
+                <button id="myButton" class="border border-gray-600 rounded-sm px-4 pb-0.5 my-2 bg-gray-600 text-white font-bold outline-offset-2" type="button">
+                resultados
+                </button>
+            </p>    
+    </div>
+   
+    <script src="./js/app.js"></script>
+</body>
+</html>
